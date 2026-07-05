@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6k0258_000.yaml, hash: 'sha256:0b52a6a5af9e0192f4ed3cfb5911dd6be6bcb321833f09a91bc4327277c496d5'}
-  - {seq: 1, filename: KR6k0258_001.yaml, hash: 'sha256:6ebe1f793d97422e117cea72c869b64db5285a90d82395206e2501014672bf92'}
+  - {seq: 0, filename: KR6k0258_000.yaml, hash: 'sha256:8b78a23452842b79ba5d165ffd3cd38515b3361c6aa7db2d4ecf5d851c0608c2'}
+  - {seq: 1, filename: KR6k0258_001.yaml, hash: 'sha256:58ee38a3ab571a6388d1f9e5179dd6cf5c5be5ade991517e36486dae2d344c77'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0258_000.markers.yaml, hash: 'sha256:e23d921e18418ce828ebb0ead3cb94a940a5e02c76d0424727a31835b019818f'}
-  - {seq: 1, role: markers, filename: assets/KR6k0258_001.markers.yaml, hash: 'sha256:d64a5c5370b61e802a4fa4e6a74d8aa065501c1387514962f83c43ccfc9491e9'}
+  - {seq: 0, role: markers, filename: assets/KR6k0258_000.markers.yaml, hash: 'sha256:05d2f956be39b176d09acaf296230d5fe6ccd9f147b1345f70b75131ea396e8b'}
+  - {seq: 1, role: markers, filename: assets/KR6k0258_001.markers.yaml, hash: 'sha256:25a2fc44963d3f92940e91457e7938bc62ee868b327ae5561cff45ede65c6acd'}
 table_of_contents:
 - ref:
     seq: 0
@@ -597,7 +597,4 @@ table_of_contents:
   label: 清涼澄觀大師十事自勵
   type: mulu
   level: 1
-hash: sha256:cc9710cfe12a325e12d180df0cfc139160508d76918589c6e17098f8286af005
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:676d84451ca4d411b22b51fb5eda6f86067ffcbed1de94599620b2c9aa21c9c2
