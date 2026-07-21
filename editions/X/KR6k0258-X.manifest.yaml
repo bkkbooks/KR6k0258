@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6k0258_000-X.yaml, hash: 'sha256:8b78a23452842b79ba5d165ffd3cd38515b3361c6aa7db2d4ecf5d851c0608c2'}
+  - {seq: 0, filename: KR6k0258_000-X.yaml, hash: 'sha256:b2260fc165eaf2a85561d881c37b20a56cfe10c86f7dae2bf7a9cf8256bd56e1'}
   - {seq: 1, filename: KR6k0258_001-X.yaml, hash: 'sha256:58ee38a3ab571a6388d1f9e5179dd6cf5c5be5ade991517e36486dae2d344c77'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0258_000-X.markers.yaml, hash: 'sha256:231b21944137d80001f9a23ae7f07393fc59656e4db6e395c7d62c323efaa81c'}
+  - {seq: 0, role: markers, filename: assets/KR6k0258_000-X.markers.yaml, hash: 'sha256:61cb7561b0da75322fbad98f70b1109f78bc5c04908c0be80c17b50531c90314'}
   - {seq: 1, role: markers, filename: assets/KR6k0258_001-X.markers.yaml, hash: 'sha256:21b0c27f9965b4f8e3859e047b2a672263c8d85c6f717bb20ad70994f626f88e'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6k0258_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1114-A 敘
@@ -595,4 +595,4 @@ table_of_contents:
   label: 清涼澄觀大師十事自勵
   type: mulu
   level: 1
-hash: sha256:933c6b1d9822ebb8a5ae62341b2e7778e98deec9f1e5ffbe295f68f33b06a62b
+hash: sha256:48b729484159a99044f081fe7877e969c59a6d8625e5c06b5d8eca2a9ed8de10
